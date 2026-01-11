@@ -1,0 +1,12 @@
+PRIMARY         = '#3b4252'  # Light 
+SECONDARY       = '#293441'  # Dark
+ACCENT          = '#4FD08A'  # Bright 
+TEXT            = '#EEEEEE'  
+WHITE           = '#ffffff'
+GRAY            = "#A0A0A0"
+ORANGE          = '#F58600'
+SOLAR_YELLOW    = '#FFFB97'
+BATTERY_CYAN    = '#87F7CE'
+TLINE_PINK      = '#FF9CB5'
+WIND_PURPLE     = '#C58AFF'
+SUBSTATION_GRAY = '#B0FA99'
